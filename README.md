@@ -98,6 +98,7 @@ Compare my previous AI setup with my current Antigravity Super Pack setup and gi
 1. Check my config directory (e.g., ~/.gemini/config, ~/.claude, ~/.codex, or ~/.cursor) for any `.bak-*` backup files and diff them against the active `mcp_config.json`, `GEMINI.md` / `AGENTS.md`, `rules/`, `skills/`, and `plugins/` folders.
 2. Calculate exact installed coverage percentages (rules active vs. 9 pack rules, skills active vs. 373 pack skills, MCP servers active vs. 7 core pack MCPs, plugins active) and show a Before vs. After table with % changes.
 3. Score my setup (0% to 100%) across 5 dimensions — Anti-Hallucination, Security Guardrails, Token Efficiency, Semantic/Tool Capability, and Verification Rigor — clearly separating exact measured counts from estimated impact.
+4. Estimate my **Token Consumption Impact (%)**: show the small startup context overhead vs. estimated **% reduction in total token consumption** during multi-step coding/debugging sessions (from bounded `StartLine`/`EndLine` reads, Context Mode output compression, Serena symbol lookups, and parallel tool batching), clearly marked as estimates.
 ```
 
 ---
