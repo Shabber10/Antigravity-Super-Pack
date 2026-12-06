@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" role="img" aria-label="Antigravity Super Pack terminal dry-run preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="330" rx="12" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+  <!-- Window controls -->
+  <circle cx="24" cy="22" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="22" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="22" r="6" fill="#10b981"/>
+  <text x="420" y="26" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" text-anchor="middle">PowerShell — Antigravity Super Pack Installer</text>
+  <line x1="0" y1="40" x2="840" y2="40" stroke="#334155" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+    <text x="24" y="72" fill="#38bdf8">PS&gt; .\install.ps1 -Target antigravity -DryRun</text>
+    <text x="24" y="102" fill="#a78bfa">==&gt; Installing to Antigravity (~/.gemini/config)</text>
+    <text x="24" y="128" fill="#cbd5e1">[dry-run] copy .\rules   -&gt; ~/.gemini/config/rules   (9 core rules)</text>
+    <text x="24" y="152" fill="#cbd5e1">[dry-run] copy .\skills  -&gt; ~/.gemini/config/skills  (373 curated skills)</text>
+    <text x="24" y="176" fill="#cbd5e1">[dry-run] copy .\plugins -&gt; ~/.gemini/config/plugins/ecc</text>
+    <text x="24" y="200" fill="#cbd5e1">[dry-run] write merged MCP config -&gt; ~/.gemini/config/mcp_config.json (7 servers)</text>
+    <text x="24" y="236" fill="#34d399" font-weight="bold">Done! Installed rules, skills, and MCP configuration.</text>
+    <text x="24" y="264" fill="#94a3b8">Verify Archify:  node "~/.gemini/config/skills/archify/bin/archify.mjs" doctor</text>
+    <text x="24" y="288" fill="#94a3b8">Audit security:  agentshield scan --path "~/.gemini/config"</text>
+    <text x="24" y="312" fill="#facc15">Start a new AI session to load all updates.</text>
+  </g>
+</svg>

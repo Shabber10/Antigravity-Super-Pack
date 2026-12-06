@@ -15,6 +15,10 @@ A complete, sanitized, portable bundle of **373 skills**, **9 core engineering r
 
 *Zero personal secrets • Zero `config.json` state • Zero hardcoded user paths • Automatic config backups*
 
+<br/>
+
+<img src="./assets/demo-preview.svg" alt="Antigravity Super Pack Installer Preview" width="800"/>
+
 </div>
 
 ---
