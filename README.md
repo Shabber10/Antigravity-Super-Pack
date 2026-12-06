@@ -94,10 +94,10 @@ chmod +x install.sh
 After installing **Antigravity Super Pack** and starting a new AI session, paste this prompt into your agent to see a full **Before vs. After** breakdown of everything that changed:
 
 ```text
-Compare my previous AI setup with my current Antigravity Super Pack setup and give me a clear summary of what changed:
+Compare my previous AI setup with my current Antigravity Super Pack setup and give me a measurable Before vs. After scorecard (including percentages):
 1. Check my config directory (e.g., ~/.gemini/config, ~/.claude, ~/.codex, or ~/.cursor) for any `.bak-*` backup files and diff them against the active `mcp_config.json`, `GEMINI.md` / `AGENTS.md`, `rules/`, `skills/`, and `plugins/` folders.
-2. List all newly added rules, skills, plugins, and MCP servers that are now active in this session.
-3. Explain concretely how my agent's behavior, guardrails (anti-hallucination, security, token efficiency), and tool capabilities are different now compared to before installing this pack.
+2. Calculate exact installed coverage percentages (rules active vs. 9 pack rules, skills active vs. 373 pack skills, MCP servers active vs. 7 core pack MCPs, plugins active) and show a Before vs. After table with % changes.
+3. Score my setup (0% to 100%) across 5 dimensions — Anti-Hallucination, Security Guardrails, Token Efficiency, Semantic/Tool Capability, and Verification Rigor — clearly separating exact measured counts from estimated impact.
 ```
 
 ---
