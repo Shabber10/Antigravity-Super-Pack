@@ -6,7 +6,8 @@
 
 A complete, sanitized, portable bundle of **373 skills**, **9 core engineering rules**, **7 pre-wired MCP servers**, and **cross-platform installers** for **Antigravity**, **Claude Code**, **Codex**, **Cursor**, **OpenCode**, and **Gemini CLI**.
 
-[![Skills](https://img.shields.io/badge/Skills-373-6366f1?style=for-the-badge)](./skills)
+[![Validate Pack](https://github.com/Shabber10/Antigravity-Super-Pack/actions/workflows/validate.yml/badge.svg)](https://github.com/Shabber10/Antigravity-Super-Pack/actions/workflows/validate.yml)
+[![Skills](https://img.shields.io/badge/Skills-373-6366f1?style=for-the-badge)](./SKILLS_INDEX.md)
 [![Rules](https://img.shields.io/badge/Core_Rules-9-10b981?style=for-the-badge)](./rules)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-7_Pre--Wired-f59e0b?style=for-the-badge)](./mcp/mcp_config.template.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)
@@ -101,6 +102,8 @@ chmod +x install.sh
 ---
 
 ### 2. 373 Curated Skills (`skills/`)
+> 📖 **[Browse the full searchable Skills Index (all 373 skills) →](./SKILLS_INDEX.md)**
+
 Combines the **ECC (Everything Claude Code)** catalog with top open-source agent skills across software engineering, security, UI/UX, DevOps, and research:
 
 | Category | Highlighted Skills | Upstream Sources |
@@ -126,7 +129,7 @@ Combines the **ECC (Everything Claude Code)** catalog with top open-source agent
 | **`playwright`** | Accessibility-tree browser automation and E2E verification |
 | **`semgrep`** | Deterministic static security analysis (SAST) across 30+ languages |
 
-Also includes **`mcp/mcp_config.optional.json`** for project-scoped `shadcn` MCP and optional `claude-mem` cross-session memory.
+Also includes **`mcp/mcp_config.optional.json`** (and [`.env.example`](./.env.example)) with ready-to-use templates for `shadcn`, `claude-mem`, `github`, `postgres`, `memory`, and `fetch`.
 
 ---
 

@@ -15,6 +15,41 @@
         "-y",
         "claude-mem"
       ]
+    },
+    "github": {
+      "description": "GitHub MCP server for PRs, issues, branches, and repository search",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      }
+    },
+    "postgres": {
+      "description": "Read-only PostgreSQL schema inspection and query MCP",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "${DATABASE_URL}"
+      ]
+    },
+    "memory": {
+      "description": "Local persistent knowledge-graph memory MCP across sessions",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "fetch": {
+      "description": "Clean web-page-to-markdown fetching MCP for documentation and articles",
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ]
     }
   }
 }

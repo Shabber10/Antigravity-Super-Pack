@@ -1,0 +1,54 @@
+name: Validate Pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate Bash installer syntax
+        run: bash -n install.sh
+
+      - name: Validate MCP JSON configs & skills
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+
+          for cfg in ("mcp/mcp_config.template.json", "mcp/mcp_config.optional.json"):
+              with open(cfg, "r", encoding="utf-8") as f:
+                  data = json.load(f)
+              assert "mcpServers" in data and isinstance(data["mcpServers"], dict), f"Invalid {cfg}"
+              print(f"OK: {cfg} ({len(data['mcpServers'])} servers)")
+
+          skills_dir = "skills"
+          missing = []
+          for d in sorted(os.listdir(skills_dir)):
+              p = os.path.join(skills_dir, d)
+              if os.path.isdir(p) and not os.path.isfile(os.path.join(p, "SKILL.md")):
+                  missing.append(d)
+          assert not missing, f"Missing SKILL.md in: {missing}"
+          print(f"OK: All {len(os.listdir(skills_dir))} skill folders have SKILL.md")
+
+          secret_pat = re.compile(r"(github_pat_[A-Za-z0-9_]{10,}|ghp_[A-Za-z0-9]{10,}|rnd_[A-Za-z0-9]{10,}|sbp_[A-Za-z0-9]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{20,})")
+          hits = []
+          for dp, _, fns in os.walk("."):
+              if ".git" in dp:
+                  continue
+              for fn in fns:
+                  fp = os.path.join(dp, fn)
+                  try:
+                      txt = open(fp, "r", encoding="utf-8", errors="ignore").read()
+                  except OSError:
+                      continue
+                  if secret_pat.search(txt):
+                      hits.append(fp)
+          assert not hits, f"Potential secrets found in: {hits}"
+          print("OK: Zero leaked secret patterns detected")
+          PY
