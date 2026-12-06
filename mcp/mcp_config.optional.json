@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "shadcn": {
+      "description": "Project-scoped shadcn/ui component registry MCP (run inside a repo with components.json)",
+      "command": "npx",
+      "args": [
+        "shadcn@latest",
+        "mcp"
+      ]
+    },
+    "claude-mem": {
+      "description": "Optional cross-session memory compression MCP (install plugin from thedotmack/claude-mem first)",
+      "command": "npx",
+      "args": [
+        "-y",
+        "claude-mem"
+      ]
+    }
+  }
+}

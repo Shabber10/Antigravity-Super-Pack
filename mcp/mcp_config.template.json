@@ -1,0 +1,55 @@
+{
+  "mcpServers": {
+    "context7": {
+      "description": "Fetch live version-specific library and framework documentation",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "serena": {
+      "description": "Semantic LSP symbol lookup, reference tracing, and surgical symbol editing",
+      "command": "__SERENA_CMD__",
+      "args": [
+        "start-mcp-server",
+        "--context",
+        "antigravity",
+        "--project-from-cwd",
+        "--open-web-dashboard",
+        "false"
+      ]
+    },
+    "context-mode": {
+      "description": "Compress large tool outputs and web fetches into local SQLite FTS5 search",
+      "command": "__CONTEXT_MODE_CMD__",
+      "args": [
+        "server",
+        "--agent",
+        "gemini"
+      ]
+    },
+    "qmd": {
+      "description": "Local hybrid BM25 and vector search across Markdown docs, notes, and PARA memory",
+      "command": "__QMD_CMD__",
+      "args": [
+        "mcp"
+      ]
+    },
+    "sequential-thinking": {
+      "description": "Structured step-by-step reasoning scratchpad for complex debugging and planning",
+      "command": "__SEQ_THINK_CMD__",
+      "args": []
+    },
+    "playwright": {
+      "description": "Accessibility-tree browser automation and E2E verification via Playwright MCP",
+      "command": "__PLAYWRIGHT_MCP_CMD__",
+      "args": []
+    },
+    "semgrep": {
+      "description": "Deterministic SAST static security scanning across 30+ languages",
+      "command": "__SEMGREP_CMD__",
+      "args": [
+        "mcp",
+        "-t",
+        "stdio"
+      ]
+    }
+  }
+}
