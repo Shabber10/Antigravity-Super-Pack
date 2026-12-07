@@ -27,6 +27,7 @@ These rules are strictly enforced across all projects, sessions, and tasks to ma
 ## 5. Proactive Context Compaction
 - **Recommend `/compact`**: When a session reaches major milestones (feature completion, build success, APK installation, bug resolution), suggest `/compact` to free context space while preserving architectural decisions.
 - **Cost-Aware Model Routing**: For trivial tasks, script executions, or syntax checks, route to lightweight models (`flash_lite` / `flash`), reserving heavy models (`pro`) for complex multi-system reasoning.
+- **Tool & MCP Schema Pruning**: Disable unused MCP servers, plugins, and tools when not needed (mirroring `CapabilitiesConfig.enabled_tools` / `disabled_tools`) so the model spends zero tokens reading irrelevant tool definitions.
 
 ## 6. Anti-Thrashing & Persistent Workspaces (Zero Context Churn)
 - **No Clone-Delete-Reclone Cycles**: Never delete and re-clone actively used repositories between tasks. Keep persistent clones in a dedicated GitHub workspace directory and run `git pull` for incremental updates.
