@@ -27,3 +27,8 @@ These rules are strictly enforced across all projects, sessions, and tasks to ma
 ## 5. Proactive Context Compaction
 - **Recommend `/compact`**: When a session reaches major milestones (feature completion, build success, APK installation, bug resolution), suggest `/compact` to free context space while preserving architectural decisions.
 - **Cost-Aware Model Routing**: For trivial tasks, script executions, or syntax checks, route to lightweight models (`flash_lite` / `flash`), reserving heavy models (`pro`) for complex multi-system reasoning.
+
+## 6. Anti-Thrashing & Persistent Workspaces (Zero Context Churn)
+- **No Clone-Delete-Reclone Cycles**: Never delete and re-clone actively used repositories between tasks. Keep persistent clones in a dedicated GitHub workspace directory and run `git pull` for incremental updates.
+- **Direct API Edits for Single-File Tweaks**: For isolated single-file updates (e.g., `README.md`, config, metadata), update directly via API or existing local clone instead of cloning an entire repository.
+- **Flag Wasteful Teardown Early**: If a requested action would cause redundant setup/teardown thrashing or context churn, warn the user upfront and propose the incremental alternative before executing.
