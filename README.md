@@ -95,24 +95,11 @@ After installing **Antigravity Super Pack** and starting a new AI session, paste
 
 ```text
 Compare my previous AI setup with my current Antigravity Super Pack setup and give me a measurable Before vs. After scorecard (including percentages):
-1. Check my config directory (e.g., ~/.gemini/config, ~/.claude, ~/.codex, or ~/.cursor) for any `.bak-*` backup files and diff them against the active `mcp_config.json`, `GEMINI.md` / `AGENTS.md`, `rules/`, `skills/`, and `plugins/` folders.
-2. Calculate exact installed coverage percentages (rules active vs. 9 pack rules, skills active vs. 5,418 pack skills, MCP servers active vs. 7 core pack MCPs, plugins active) and show a Before vs. After table with % changes.
+1. Check my config directory (e.g., ~/.gemini/config, ~/.claude, ~/.codex, or ~/.cursor) for any `.bak-*` backup files and diff them against the active `mcp_config.json`, `GEMINI.md` / `AGENTS.md`, `rules/`, `skills/`, and `plugins/` folders. If no `.bak-*` backups exist, use a default blank setup (0 rules, 0 skills, 0 MCPs, 0 plugins) as the "Before Pack" baseline (and note any pre-existing/extra local items separately).
+2. Calculate exact installed coverage percentages (rules active vs. 9 pack rules, skills active vs. 5,418 pack skills, core MCP servers active vs. 7 core pack MCPs, optional MCPs active vs. 8 optional pack MCPs, and plugins active vs. 2 pack plugins) and show a Before vs. After table with % changes.
 3. Score my setup (0% to 100%) across 5 dimensions — Anti-Hallucination, Security Guardrails, Token Efficiency, Semantic/Tool Capability, and Verification Rigor — clearly separating exact measured counts from estimated impact.
-4. Estimate my **Token Consumption Impact (%)**: show the small startup context overhead vs. estimated **% reduction in total token consumption** during multi-step coding/debugging sessions (from bounded `StartLine`/`EndLine` reads, Context Mode output compression, Serena symbol lookups, and parallel tool batching), clearly marked as estimates.
+4. Estimate my **Token Consumption Impact (%)**: show the small startup context overhead vs. estimated **% reduction in total token consumption** during multi-step coding/debugging sessions (from bounded `StartLine`/`EndLine` reads, Context Mode output compression, Serena / codebase-memory-mcp / Trail-Code symbol & graph lookups, and parallel tool batching), clearly marked as estimates.
 ```
-
-### Before vs. After Installing (Pack Comparison)
-
-| Component | Before Pack (Default) | Super Pack v1 | Current Pack | Net Gain (Before → Current) |
-|---|---:|---:|---:|---:|
-| **Global Instructions (`GEMINI.md` / `AGENTS.md`)** | 0 | 1 | **1** | **+1 unified ruleset** |
-| **Core Engineering Rules (`rules/`)** | 0 | 9 | **9** | **+9 rules (100% pack)** |
-| **Curated Skills (`skills/`)** | 0 | 373 | **5,418** | **+5,418 skills (+1,352% vs v1)** |
-| **Core Pre-Wired MCP Servers** | 0 | 7 | **7** (`context7`, `serena`, `context-mode`, `qmd`, `sequential-thinking`, `playwright`, `semgrep`) | **+7 core MCPs** |
-| **Optional MCP Templates (`mcp_config.optional.json`)** | 0 | 6 | **8** *(adds `trail` & `codebase-memory-mcp`)* | **+8 optional MCPs** |
-| **Plugins (`plugins/`)** | 0 | 2 | **2** (`ecc` + `gravitas-antigravity-optional`) | **+2 plugins** |
-
-> **Estimated Token Impact (multi-step sessions):** Adds a small startup overhead (~24 KB / ~6k estimated tokens for `GEMINI.md` + `rules/`, while skills load on demand via progressive disclosure) in exchange for an **estimated ~35%–55% reduction in total token consumption** during multi-step coding and debugging via bounded `StartLine`/`EndLine` reads, `context-mode` SQLite FTS5 compression, `serena` / `codebase-memory-mcp` / `trail` symbol & graph lookups, and parallel tool batching.
 
 ---
 
