@@ -131,6 +131,7 @@ Combines the **ECC (Everything Claude Code)** catalog with top open-source agent
 | **Code Review, Security & QA** | `coderabbit-review`, `simplify-codebase`, `test-value`, `qa-acceptance`, `semgrep-security`, `agent-shield`, `blind-llm-agents` | `coderabbitai/awesome-coderabbit`, `tt-a1i/archify`, `paperclipai/paperclip`, `semgrep/semgrep`, `affaan-m/agentshield`, `qybaihe/bla` |
 | **UI/UX, React, Diagrams & Video** | `unslop`, `ui-ux-pro-max`, `shadcn-ui`, `wireframe`, `design-critique`, `archify`, `archify-pr`, `vercel-react-best-practices`, `web-design-guidelines`, `vercel-composition-patterns`, `vercel-react-native-skills`, `vercel-optimize`, `writing-guidelines`, `agnes-video-generator` | `heydamir/unslop`, `nextlevelbuilder/ui-ux-pro-max-skill`, `shadcn-ui/ui`, `paperclipai/paperclip`, `tt-a1i/archify`, `vercel-labs/agent-skills`, `lcy362/agnes-video-generator` |
 | **Live Docs, Symbols, Search & QA** | `context7`, `serena`, `context-mode`, `qmd`, `repomix-explorer`, `agent-browser`, `mobile-agent-testers`, `free-for-dev`, `claude-mem`, `paperclip` | `upstash/context7`, `oraios/serena`, `mksglu/context-mode`, `tobi/qmd`, `yamadashy/repomix`, `vercel-labs/agent-browser`, `pierridotite/mobile-agent-testers`, `ripienaar/free-for-dev`, `thedotmack/claude-mem`, `paperclipai/paperclip` |
+| **Agent Personas, Video & Discovery** | `agency-*` (283 specialist personas), `find-skills`, `ai-video-gen`, `remotion-video`, `hyperframes` | `msitarzewski/agency-agents`, `vercel-labs/skills`, `OpenMontageInc/OpenMontage`, `benjaminasterA/antigravity-awesome-skills`, `ComposioHQ/awesome-claude-skills`, `sickn33/agentic-awesome-skills` |
 
 ---
 
@@ -147,7 +148,7 @@ Combines the **ECC (Everything Claude Code)** catalog with top open-source agent
 | **`playwright`** | Accessibility-tree browser automation and E2E verification |
 | **`semgrep`** | Deterministic static security analysis (SAST) across 30+ languages |
 
-Also includes **`mcp/mcp_config.optional.json`** (and [`.env.example`](./.env.example)) with ready-to-use templates for `shadcn`, `claude-mem`, `github`, `postgres`, `memory`, and `fetch`.
+Also includes **`mcp/mcp_config.optional.json`** (and [`.env.example`](./.env.example)) with ready-to-use templates for `shadcn`, `claude-mem`, `github`, `postgres`, `memory`, `fetch`, `trail` (`trailhq/Trail-Code`), and `codebase-memory-mcp` (`DeusData/codebase-memory-mcp`).
 
 ---
 
