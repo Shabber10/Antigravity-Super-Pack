@@ -50,6 +50,20 @@
       "args": [
         "mcp-server-fetch"
       ]
+    },
+    "trail": {
+      "description": "Tree-sitter codebase map and persistent agent memory via Trail-Code (formerly Graft)",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@trailhq/trail-code",
+        "mcp"
+      ]
+    },
+    "codebase-memory-mcp": {
+      "description": "Local persistent code knowledge graph MCP across 165 languages (DeusData/codebase-memory-mcp)",
+      "command": "codebase-memory-mcp",
+      "args": []
     }
   }
 }
