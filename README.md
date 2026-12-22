@@ -23,6 +23,14 @@ _Zero personal secrets • Zero `config.json` state • Zero hardcoded user path
 
 ---
 
+<!-- DEMO_START -->
+## 🎬 Demo
+
+![Demo](assets/demo.gif)
+
+> [Watch HD Video (MP4)](assets/demo.mp4)
+<!-- DEMO_END -->
+
 ## 🔍 Verify & Compare (Before vs. After Installing)
 
 After installing **Antigravity Super Pack** and starting a new AI session, paste this prompt into your agent to see a full **Before vs. After** breakdown of everything that changed:
